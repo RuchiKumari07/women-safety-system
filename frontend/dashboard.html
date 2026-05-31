@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women Safety Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- LEAFLET MAP -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+    <!-- NAVBAR -->
+
+<div class="navbar">
+
+    <div class="logo">
+        🛡 Women Safety System
+    </div>
+
+    <div class="nav-right">
+
+        <span id="welcomeUser">
+            Welcome User
+        </span>
+
+        
+
+    </div>
+
+</div>
+
+<div class="dashboard-container">
+
+    <!-- HEADER -->
+    <div class="dashboard-title">
+        <h1>🛡 Women Safety Dashboard</h1>
+        <p>Stay Safe • Stay Connected • Stay Protected</p>
+    </div>
+
+    <!-- GRID -->
+    <div class="dashboard-grid">
+
+        <!-- LIVE MAP -->
+        <div class="card">
+            <h2>📍 Live Location Tracking</h2>
+
+            <div id="map"></div>
+        </div>
+
+        <!-- VOICE SOS -->
+        <div class="card">
+            <h3>🎤 Voice Activated SOS</h3>
+
+            <button id="voiceSOSBtn">
+                Start Voice SOS
+            </button>
+
+            <p>
+                Say:
+                <b>"help"</b>
+                or
+                <b>"save me"</b>
+            </p>
+        </div>
+
+        <!-- SHAKE SOS -->
+        <div class="card">
+            <h3>📳 Shake SOS</h3>
+
+            <p>
+                Shake phone quickly 3 times
+                to trigger emergency alert.
+            </p>
+        </div>
+
+        <!-- SOS -->
+        <div class="card">
+            <h3>🚨 Emergency SOS</h3>
+
+            <button id="sosBtn">
+                SEND SOS
+            </button>
+        </div>
+
+        <!-- CONTACTS -->
+<div class="card">
+
+    <h3>📞 Emergency Contacts</h3>
+
+    <input
+        type="text"
+        id="contactName"
+        placeholder="Contact Name"
+    >
+
+    <input
+        type="text"
+        id="contactPhone"
+        placeholder="Phone Number"
+    >
+
+    <input
+        type="email"
+        id="contactEmail"
+        placeholder="Email"
+    >
+
+    <button id="addContactBtn">
+        Add Contact
+    </button>
+
+    <ul id="contactList"></ul>
+
+</div>
+
+        <!-- LOCATION -->
+        <div class="card">
+            <h3>📍 Current Location</h3>
+
+            <p id="location">
+                Location not fetched
+            </p>
+
+            <button onclick="getLocation()">
+                Get Location
+            </button>
+        </div>
+
+        <!-- USER -->
+        <div class="card">
+            <h3>👤 User Status</h3>
+
+            <p>
+                Logged In Successfully
+            </p>
+        </div>
+
+        <!-- PROFILE -->
+        <div class="card">
+            <h2>👩 User Profile</h2>
+
+            <div class="profile-card">
+
+                <p>
+                    <strong>Name:</strong>
+                    <span id="profileName">
+                        Loading...
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <span id="profileEmail">
+                        Loading...
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Phone:</strong>
+                    <span id="profilePhone">
+                        Not Added
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Role:</strong>
+                    <span id="profileRole">
+                        user
+                    </span>
+                </p>
+
+            </div>
+        </div>
+        <!-- GUIDELINES & HELPLINES -->
+
+<div class="card">
+
+    <h2>🆘 Safety Guidelines</h2>
+
+    <ul class="guideline-list">
+
+        <li>📞 Women Helpline: 1091</li>
+
+        <li>🚓 Police Emergency: 100</li>
+
+        <li>🚑 Ambulance: 108</li>
+
+        <li>👶 Child Helpline: 1098</li>
+
+        <li>🌐 Cyber Crime: 1930</li>
+
+    </ul>
+
+    <hr style="margin:15px 0; opacity:0.3;">
+
+    <h3>📌 Safety Tips</h3>
+
+    <p>• Share live location with trusted contacts.</p>
+
+    <p>• Avoid isolated areas at night.</p>
+
+    <p>• Use Voice SOS in emergency situations.</p>
+
+    <p>• Keep emergency contacts updated.</p>
+
+</div>
+
+    </div>
+
+    <!-- LOGOUT -->
+    <button class="logout-btn" onclick="logout()">
+        Logout
+    </button>
+
+</div>
+
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+<audio
+    id="sirenSound"
+    src="audio/siren.mp3">
+</audio>
+
+</body>
+</html>

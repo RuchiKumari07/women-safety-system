@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+<div class="admin-container">
+
+    <h1>Women Safety Admin Dashboard</h1>
+
+    <div class="stats">
+
+        <div class="card">
+            <h2>Total Users</h2>
+            <p id="totalUsers">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Total SOS Alerts</h2>
+            <p id="totalSOS">0</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>All Users</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="usersTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <div class="section">
+
+        <h2>SOS Alerts</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>User ID</th>
+                    <th>Latitude</th>
+                    <th>Longitude</th>
+                    <th>Status</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="sosTable"></tbody>
+
+        </table>
+
+    </div>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+</div>
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>
