@@ -1,4 +1,4 @@
-# 🚨 Women Safety System
+# 🚨 Women Safety System with voice Activated sos
 
 A full-stack web application designed to enhance women's safety by providing real-time emergency alerts, user authentication, and an admin monitoring system.
 
@@ -12,11 +12,13 @@ The Women Safety System is built to help users send emergency SOS alerts instant
 
 - 🔐 Secure User Registration & Login
 - 🚨 One-click SOS Emergency Alert System
+- 🎤 Voice Activated SOS Feature ("Help Me","Emergency")
 - 📍 Live Location Sharing (Google Maps link)
 - 📞 Emergency Contact Management
 - 🧑‍💼 Admin Dashboard for monitoring users & alerts
 - 📧 Email Notification System (if configured)
 - 🔊 Siren Alert on emergency trigger
+- 🔒 Safety Guidelines
 
 
 ## 🛠️ Tech Stack

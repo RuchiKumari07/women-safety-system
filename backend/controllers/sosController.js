@@ -115,14 +115,14 @@ exports.triggerSOS = async (req, res) => {
 
         console.log("📨 SENDING EMAIL TO:", contact.email);
 
-        await sendEmergencyEmail(
+        sendEmergencyEmail(
           {
             name: user.name,
             email: contact.email,
             phone: user.phone || "N/A"
           },
           locationLink
-        );
+        ).catch(err => console.log("Email Error:",err));
 
         console.log("✅ EMAIL SENT:", contact.email);
 
